@@ -1,0 +1,3 @@
+# Offline tests use Python 3.11+ standard library only.
+# Notebooks require an Azure Databricks Runtime with Spark and Delta Lake.
+# Do not install standalone PySpark to simulate Databricks dbutils or Auto Loader.
