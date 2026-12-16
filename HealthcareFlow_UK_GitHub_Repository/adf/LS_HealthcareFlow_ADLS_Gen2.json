@@ -1,0 +1,11 @@
+{
+  "name": "LS_HealthcareFlow_ADLS_Gen2",
+  "type": "Microsoft.DataFactory/factories/linkedservices",
+  "properties": {
+    "annotations": [],
+    "type": "AzureBlobFS",
+    "typeProperties": {
+      "url": "https://REPLACE_WITH_STORAGE_ACCOUNT.dfs.core.windows.net/"
+    }
+  }
+}
