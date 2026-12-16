@@ -1,0 +1,27 @@
+{
+  "name": "DS_HealthcareFlow_Binary",
+  "properties": {
+    "linkedServiceName": {
+      "referenceName": "LS_HealthcareFlow_ADLS_Gen2",
+      "type": "LinkedServiceReference"
+    },
+    "parameters": {
+      "DirectoryPath": {
+        "type": "string"
+      }
+    },
+    "annotations": [],
+    "type": "Binary",
+    "typeProperties": {
+      "location": {
+        "type": "AzureBlobFSLocation",
+        "folderPath": {
+          "value": "@dataset().DirectoryPath",
+          "type": "Expression"
+        },
+        "fileSystem": "REPLACE_WITH_CONTAINER"
+      }
+    }
+  },
+  "type": "Microsoft.DataFactory/factories/datasets"
+}
