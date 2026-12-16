@@ -12,6 +12,10 @@ jobs:
   offline-checks:
     runs-on: ubuntu-latest
 
+    defaults:
+      run:
+        working-directory: HealthcareFlow_UK_GitHub_Repository
+
     steps:
       - uses: actions/checkout@v4
 
